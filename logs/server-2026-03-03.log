@@ -1,0 +1,3 @@
+{"timestamp":"2026-03-03T15:19:42.904Z","level":"INFO","service":"server","message":"CareerForge API running on port 3000"}
+{"timestamp":"2026-03-03T15:19:42.907Z","level":"INFO","service":"server","message":"Health check: http://localhost:3000/api/health"}
+{"timestamp":"2026-03-03T15:19:42.908Z","level":"INFO","service":"server","message":"Dashboard: http://localhost:3000"}
